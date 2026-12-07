@@ -2,7 +2,7 @@
 Founder: Dan Ionescu
 Company: AiVenture S.R.L.
 Flagship: 5THELEMENT.ai
-Contact: contact@5thelement.ai
+Contact: contact@aiventure.ro
 
 /* SITE */
 Site: EU AI ACT READY™ (eu-ai-act.ro)
